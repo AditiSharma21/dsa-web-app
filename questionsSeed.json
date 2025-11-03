@@ -1,0 +1,28 @@
+[
+  {
+    "qid": "q001",
+    "title": "Two Sum",
+    "difficulty": "Easy",
+    "tags": [
+      "array",
+      "hashmap"
+    ],
+    "description": "Given an array of integers, return indices of the two numbers that add to a target.",
+    "sampleInput": "[2,7,11,15], target=9",
+    "sampleOutput": "[0,1]",
+    "premium": false
+  },
+  {
+    "qid": "q002",
+    "title": "Longest Substring Without Repeating Characters",
+    "difficulty": "Medium",
+    "tags": [
+      "strings",
+      "sliding window"
+    ],
+    "description": "Find length of the longest substring without repeating characters.",
+    "sampleInput": "abcabcbb",
+    "sampleOutput": "3",
+    "premium": true
+  }
+]
